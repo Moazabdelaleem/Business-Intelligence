@@ -1,0 +1,11 @@
+# Power BI Temp and Backup files
+*.tmp
+*_Backup.*
+*AutoRecovery*
+
+# SSMS & SQL Project User Settings
+*.user
+*.suo
+*.sqlproj.user
+*.dbmdl
+*.jfm
